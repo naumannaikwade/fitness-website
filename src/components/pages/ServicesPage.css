@@ -1,0 +1,139 @@
+/* ServicesPage.css */
+
+.services-page {
+  padding: 5rem 2rem;
+  background-color: #1f2937; /* gray-800 */
+  color: #d1d5db; /* gray-300 */
+  min-height: calc(100vh - 70px);
+}
+
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.services-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.services-header h2 {
+  font-size: 2.5rem;
+  color: #10b981; /* emerald-400 */
+  margin-bottom: 0.5rem;
+}
+
+.services-header p {
+  font-size: 1rem;
+  color: #9ca3af; /* gray-400 */
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.services-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.service-card {
+  background-color: #111827; /* gray-900 */
+  border: 1px solid #10b981;
+  border-radius: 1rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+}
+
+.service-card.popular {
+  border-width: 2px;
+  position: relative;
+}
+
+.service-card .badge {
+  position: absolute;
+  top: -1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #10b981;
+  color: #111827;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.25rem 1rem;
+  border-radius: 9999px;
+}
+
+.service-card h3 {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  color: #d1fae5;
+}
+
+.card-desc {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #9ca3af;
+}
+
+.card-price {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #10b981;
+}
+
+.card-price span {
+  font-size: 1rem;
+  font-weight: normal;
+  color: #9ca3af;
+}
+
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.service-card ul li {
+  padding: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.service-card ul li::before {
+  content: "✓";
+  color: #10b981;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.btn {
+  background-color: #10b981;
+  color: #111827;
+  font-weight: bold;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #059669;
+}

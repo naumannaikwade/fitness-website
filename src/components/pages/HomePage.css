@@ -1,0 +1,231 @@
+/* ---- Hero Section ---- */
+.home-hero {
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+              url('https://images.pexels.com/photos/5327450/pexels-photo-5327450.jpeg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.home-overlay {
+  text-align: center;
+  padding: 0 2rem;
+  z-index: 1;
+}
+
+.home-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  animation: fadeInDown 1s ease-out;
+}
+
+@media (min-width: 768px) {
+  .home-title {
+    font-size: 5rem;
+  }
+}
+
+.home-subtitle {
+  font-size: 1.2rem;
+  color: #d1d5db;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  animation: fadeIn 1.5s ease-out;
+}
+
+@media (min-width: 768px) {
+  .home-subtitle {
+    font-size: 1.5rem;
+  }
+}
+
+.home-cta {
+  background-color: #34d399;
+  color: #111827;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  animation: fadeInUp 2s ease-out;
+}
+
+.home-cta:hover {
+  background-color: #059669;
+  transform: scale(1.05);
+}
+
+/* Scroll Down Indicator */
+.scroll-down-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  height: 40px;
+  border: 2px solid #34d399;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+.scroll-down-indicator span {
+  display: block;
+  width: 4px;
+  height: 8px;
+  background: #34d399;
+  border-radius: 2px;
+  animation: scroll 1.5s infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(16px); opacity: 0.5; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Hero Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ---- Stats Section ---- */
+.home-stats {
+  background-color: #111827;
+  padding: 4rem 2rem;
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .stats-container {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+
+.stat-card {
+  background-color: #1f2937;
+  padding: 2rem 3rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  color: #34d399;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+  color: #d1d5db;
+  font-size: 1rem;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ---- Features Section ---- */
+.home-features {
+  background-color: #111827;
+  padding: 6rem 2rem;
+}
+
+.features-container {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .features-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.feature-card {
+  background-color: #1f2937;
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #34d399;
+  margin-bottom: 1rem;
+}
+
+.feature-card p {
+  color: #d1d5db;
+  font-size: 1rem;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ---- CTA Section ---- */
+.home-cta-section {
+  background: linear-gradient(135deg, #059669, #10b981);
+  padding: 6rem 2rem;
+  text-align: center;
+  color: white;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+}
+
+.home-cta-section h2 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.home-cta-section p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.home-cta-section .home-cta.secondary {
+  background-color: #ffffff;
+  color: #059669;
+}
+
+.home-cta-section .home-cta.secondary:hover {
+  background-color: #d1fae5;
+  transform: scale(1.05);
+}

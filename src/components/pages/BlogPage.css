@@ -1,0 +1,127 @@
+/* BlogPage.css */
+
+.blog-page {
+  padding: 5rem 2rem;
+  background-color: #1f2937; /* gray-800 */
+  color: #d1d5db; /* gray-300 */
+  min-height: calc(100vh - 70px);
+}
+
+.blog-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.blog-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.blog-header h2 {
+  font-size: 2.5rem;
+  color: #10b981; /* emerald-400 */
+  margin-bottom: 0.5rem;
+}
+
+.blog-header p {
+  font-size: 1rem;
+  color: #9ca3af; /* gray-400 */
+}
+
+.blog-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.blog-post {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background-color: #111827; /* gray-900 */
+  border-radius: 0.5rem;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  align-items: stretch; /* image will stretch to full height */
+  margin-bottom: 50px;
+}
+
+.blog-image {
+  flex: 0 0 300px; /* fixed width */
+  height: auto;
+}
+
+.blog-image img {
+  width: 100%;
+  height: 100%;       /* full height of parent */
+  object-fit: cover;  /* maintain aspect ratio */
+  border-radius: 8px;
+}
+
+.blog-content {
+  flex: 1;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-meta {
+  font-size: 0.875rem;
+  color: #9ca3af; /* gray-400 */
+  margin-bottom: 0.5rem;
+}
+
+.blog-title {
+  font-size: 1.5rem;
+  color: #6ee7b7; /* emerald-300 */
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.blog-text {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  white-space: pre-line; /* preserves line breaks */
+  overflow-wrap: break-word;
+  flex-grow: 1;
+}
+
+.blog-link {
+  margin-top: auto;
+  background: #1e293b;
+  color: #fff;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background 0.3s, color 0.3s;
+}
+
+.blog-link:hover {
+  background: #10b981;
+  color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .blog-post {
+    flex-direction: column;
+  }
+
+  .blog-image {
+    width: 100%;
+    flex: none;
+  }
+
+  .blog-image img {
+    width: 100%;
+    height: auto;
+  }
+
+  .blog-content {
+    padding: 1rem 0;
+  }
+}
